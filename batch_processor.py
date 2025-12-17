@@ -37,3 +37,4 @@ def batch_decrypt(file_paths, password, overwrite=False):
             print(f"Failed to decrypt {file}: {e}")
 
 
+
